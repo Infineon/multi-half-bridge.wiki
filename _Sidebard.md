@@ -2,8 +2,8 @@
 
 <a href="Library-Details"><b>2. Library Details</b></a><br>
  > <a href="Library-Architecture">Library Architecture</a><br>
- > <a href="TLE94112-API">Hall Switch API</a><br>
- > <a href="TLE94112Motor-API">Hall Speed API</a><br>
+ > <a href="TLE94112-API">TLE94112 API</a><br>
+ > <a href="TLE94112Motor-API">TLE94112Motor API</a><br>
  > <a href="PAL-Interface">PAL Interface</a><br>
  > <a href="Source-Tree-Structure">Source Tree Structure</a><br>
  > <a href="Preprocessor-Configuration">Preprocessor Configuration</a><br>

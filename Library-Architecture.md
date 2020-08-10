@@ -83,7 +83,7 @@ Given a particular hardware platform and development software framework, most of
 configuration can be already determined by default. This part of the framework API just define some 
 pre configured instances for common and officially supported evaluation kits based configuration. 
 
-These instances are available in the *"src/framework/sample_fmwk/wrapper/hall-switch-platf-xxx.hpp/cpp"*
+These instances are available in the *"src/framework/sample_fmwk/wrapper/zzz-platf-xxx.hpp/cpp"*
 source files. 
 
 Check out the supported ones in the [Hardware Platforms](Hardware-Platforms) section.

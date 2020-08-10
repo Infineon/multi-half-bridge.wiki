@@ -6,9 +6,9 @@ In the following sections, some additional explanations and hints are provided:
 
 Implement the abstract PAL interface for you framework. The **GPIO class** implementation is mandatory. The **Timer class** is only required by the Hall Speed class. Thus, optional if the Hall Speed class is not used.
 
-The Doxygen comments on the *"src/pal/hall-pal-gpio.hpp"* and *"src/pal/hall-pal-timer-hpp"* describe the required behaviour of each function of the [PAL Interface](PAL-Interface). 
+The Doxygen comments on the *"src/pal/hall-pal-gpio.hpp"* and *"src/pal/hall-pal-timer-hpp"* describe the required behavior of each function of the [PAL Interface](PAL-Interface). 
 
-Consider the existing framework implementations as reference examples for you design: *"/src/frawework/sample_fmwk/pal"*. Some of the functions are optional depending on your framework and intended usage of the library. 
+Consider the existing framework implementations as reference examples for you design: *"/src/framework/sample_fmwk/pal"*. Some of the functions are optional depending on your framework and intended usage of the library. 
 
 That is the case of *init()* and *deinit()*, which take care of the hardware peripherals init/deinitialization. If this is done in your main application (or somewhere else outside the library), there is no need of delegating such initialization to the Hall Switch library. The definition of these functions can just be a return with the success return code.
 
@@ -40,12 +40,12 @@ To illustrate this approach, it is easier to evaluate a concrete implementation 
 
     As for the constructor, the same philosophy can apply to other functions of the public API. In case of Arduino, as a hobbyist and makers environment, clarity and simplicity might prevail over configurability and functionality. Therefore, the [wrapper API](Arduino-API) further hides, group or eliminate certain functionalities. 
      
-    For each ecosystem and framework, any other criteria can be chosen, hopefully matching as well its code conventions, implentation principles and paradigms.  
+    For each ecosystem and framework, any other criteria can be chosen, hopefully matching as well its code conventions, implantation principles and paradigms.  
 
-2. Define structs with the hadware configuration parameters pre-configured for the ported stackable eval kit based hardware platforms. 
-For existing hardware peripheral break-out boards and shields hardware connections with the base MCU evaluation boards, the GPIO ports (and the timer instances) might be are already fixed.
+2. Define structs with the hardware configuration parameters pre-configured for the ported stackable eval kit based hardware platforms. 
+For existing hardware peripheral break-out boards and shields hardware connections with the base MCU evaluation boards, the GPIO ports (and the timer instances) might be are already fixed (These examples refer to the Infineon Hall Switch and the TLE4964 sensors and are not needed for the *TLE94112*).
 
-    A constructor accepting as argument these predefined configuration can make life even easiers to the library users.
+    A constructor accepting as argument these predefined configuration can make life even easier to the library users.
 
     Considering again the Arduino API as example, a Hall Switch constructor is provided which accepts *PlatformIno_t* structs:
 
@@ -62,7 +62,7 @@ For existing hardware peripheral break-out boards and shields hardware connectio
 
     extern PlatformIno_t TLE4922_2GoKit;                /**< TLE4922 Kit 2Go  */
     ```
-    Its definition can be found in the correponding .cpp file.
+    Its definition can be found in the corresponding .cpp file.
 
 
 

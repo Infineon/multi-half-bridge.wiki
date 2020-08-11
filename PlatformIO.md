@@ -18,8 +18,10 @@ framework = arduino
 
 lib_deps =
 # Using a library name
-hall-switch
-    
+DC-Motor-Control-TLE94112EL
+
 # Using the repository URL
     https://github.com/Infineon/DC-Motor-Control-TLE94112EL.git#master
 ```
+You can also simply take the platformio.ini file from the main *TLE94112* repo. THis file includes all settings for using
+this library with 

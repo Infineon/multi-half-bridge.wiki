@@ -107,7 +107,7 @@ The *TLE94112* needs a continuous low signal on chipselect (SS) during send and 
 SPI driver. Therefore we leave the chipselect (SS) pin on WICED_GPIO_22 and set the real chipselect on WICED_GPIO_7 is set in the
 framework SPIC class. Also the default GSIO SPI driver is not complete. We will exchange that with the bit banging driver too.
 
-For these changes in the SPI we add an additional SPI port to the platform_spi_peripherals list as WICEP_SPI_0 with the
+For these changes in the SPI we add an additional SPI port to the platform_spi_peripherals list as WICED_SPI_0 with the
 following setting in the *<WICED_SDK>/platforms/<platform_name>/platform.c file. This additional setting will not disturb
 any existing code, as we define a new SPI port.
 ```

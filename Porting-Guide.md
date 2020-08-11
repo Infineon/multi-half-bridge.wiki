@@ -42,7 +42,7 @@ To illustrate this approach, it is easier to evaluate a concrete implementation 
      
     For each ecosystem and framework, any other criteria can be chosen, hopefully matching as well its code conventions, implantation principles and paradigms.  
 
-2. Define structs with the hardware configuration parameters pre-configured for the ported stackable eval kit based hardware platforms. 
+2. Define structs with the hardware configuration parameters pre-configured for the ported stacked eval kit based hardware platforms. 
 For existing hardware peripheral break-out boards and shields hardware connections with the base MCU evaluation boards, the GPIO ports (and the timer instances) might be are already fixed (These examples refer to the Infineon Hall Switch and the TLE4964 sensors and are not needed for the *TLE94112*).
 
     A constructor accepting as argument these predefined configuration can make life even easier to the library users.

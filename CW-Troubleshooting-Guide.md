@@ -125,7 +125,7 @@ const platform_spi_t platform_spi_peripherals[] =
 ```
 
 Additional to the platform_spi_peripherals setting we need to extend the wiced_spi_t enum in *<WICED_SDK>/platforms/<platform_name>/platform.h
-to this, by including the WICED_SPI_0 into it.
+to this, by including the WICED_SPI_0 into it (see picture below).
 ```
 typedef enum
 {
@@ -144,4 +144,4 @@ Files to be change:
 
 ### Powering the shield
 Last, but not least we need to power the *TLE94112* shield. Also this shield can run with either 3.3V or 5V, it needs it VDD power on the
-5V pin of the Arduino header, but this pin is not connected on the 43xxx board, so we have to set the 3.3V and the 5V pin short.
+5V pin of the Arduino header, but this pin is not connected on the 43xxx board, so we have to set the 3.3V and the 5V pin short (see picture above).

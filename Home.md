@@ -45,39 +45,26 @@ is a protected twelve-fold half-bridge driver designed especially for automotive
 <table>
     <tr>
         <td><b>1. Home</b></td>
-        <td> 
-        </td>
+        <td> </td>
     </tr>
     <tr>
         <td><a href="Library-Details"><b>2. Library Details</b></td>
-        <td>
-        Library architecture, general API and usage information
-        </td>
+        <td>Library architecture, general API and usage information</td>
     </tr>
     <tr>
         <td><a href="Hardware-Platforms"><b>3. Hardware Platforms</b></a></td>
-        <td>
-        List of supported microcontroller platforms
-        </td>
+        <td>List of supported microcontroller platforms</td>
     </tr>
     <tr>
         <td><a href="Software-Frameworks"><b>4. Software Frameworks</b></td>
-        <td>
-        List of supported embedded software frameworks and specific APIs
-        </td>
+        <td>List of supported embedded software frameworks and specific APIs</td>
     </tr>
-    </tr>
-        <tr>
+    <tr>
         <td><a href="Related-Links"><b>5. Examples</b></a></td>
-        <td>
-        Description of the library examples
-        </td>
+        <td>Description of the library examples</td>
     </tr>
-    </tr>
-        <tr>
+    <tr>
         <td><a href="Related-Links"><b>6. Related Links</b></a></td>
-        <td>
-        Useful links related to this repository
-        </td>
+        <td>Useful links related to this repository</td>
     </tr>
 </table>

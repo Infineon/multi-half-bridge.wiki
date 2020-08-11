@@ -4,9 +4,9 @@ In the following sections, some additional explanations and hints are provided:
 
 ## Framework PAL Implementation
 
-Implement the abstract PAL interface for you framework. The **GPIO class** implementation is mandatory. The **Timer class** is only required by the Hall Speed class. Thus, optional if the Hall Speed class is not used.
+Implement the abstract PAL interface for you framework. The **GPIO class**, **Timer class** and **SPIC class** are mandatory.
 
-The Doxygen comments on the *"src/pal/hall-pal-gpio.hpp"* and *"src/pal/hall-pal-timer-hpp"* describe the required behavior of each function of the [PAL Interface](PAL-Interface). 
+The Doxygen comments on the *"src/pal/gpio.hpp"*, *"src/pal/timer-hpp"* and *"src/pal/spic-hpp"* describe the required behavior of each function of the [PAL Interface](PAL-Interface). 
 
 Consider the existing framework implementations as reference examples for you design: *"/src/framework/sample_fmwk/pal"*. Some of the functions are optional depending on your framework and intended usage of the library. 
 
@@ -14,13 +14,13 @@ That is the case of *init()* and *deinit()*, which take care of the hardware per
 
 ## Framework API Wrapper
 
-The framework API wrapper implementation is optional. It is meant to ease the usage of *Hall Switch* and *Hall Speed*. Mostly the main help is to avoid the creation of the GPIO and Timer object instances for the developer. 
+The framework API wrapper implementation is optional, it is meant to ease the usage. Mostly the main help is to avoid the creation of the GPIO, Timer and SPI object instances for the developer. 
 
-To illustrate this approach, it is easier to evaluate a concrete implementation of the Arduino Wrapper implementation *"src/hall-switch-ino.hpp/cpp"* (these files should be located under *"src/framework/arduino/wrapper/"*. More info [here](Source-Tree-Structure#warning-exceptions)):
+To illustrate this approach, it is easier to evaluate a concrete implementation of the Arduino Wrapper implementation *"src/TLE94112-ino.hpp/cpp"* (these files should be located under *"src/framework/arduino/wrapper/"*. More info [here](Source-Tree-Structure#warning-exceptions)):
 
-1. Adapt the constructor arguments to those used for GPIO and Timer creation in the new framework, using the native data types and structures. Hide what can be already defined for that platform and provide as much abstraction and simplicity as possible.
+1. Adapt the constructor arguments to those used for platform class creation (GPIO, Timer and SPI) in the new framework, using the native data types and structures. Hide what can be already defined for that platform and provide as much abstraction and simplicity as possible.
 
-    For example, the core library Hall API constructor:
+    For example, the core library Hall API constructor (this is an example and similar for the TLE94112):
 
     ```
     HallSwitch(GPIO    * output,

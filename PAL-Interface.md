@@ -4,7 +4,7 @@ For this shield, the platform resources that need to be provided are:
 
 * **GPIO**. Digital input and output ports.
 * **Timer**. A timer for speed calculation related functionalities. 
-* **SPI**. A SPI interface related functionalities. 
+* **SPIC**. A SPI class interface related functionalities. 
 
 The PAL interfaces are implemented as C++ pure virtual classes.
 
@@ -35,7 +35,7 @@ Find the complete specification for each function of the GPIO PAL interface in t
 
 Find the complete specification for each function of the Timer PAL interface in the [PAL Interface](https://infineon.github.io/hall-switch/d1/d9a/group__hspal.html) Doxygen docs section.
 
-### SPI PAL API
+### SPIC PAL API
 
 * init()
 * deinit()

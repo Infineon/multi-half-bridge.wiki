@@ -1,5 +1,5 @@
 
-The source folder structure is organized according to the described architecture in the [Library Architecure](Library-Architecture) section: 
+The source folder structure is organized according to the described architecture in the [Library Architecture](Library-Architecture) section: 
 
 ```
 root

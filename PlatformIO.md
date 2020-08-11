@@ -8,7 +8,7 @@ With the project created, now the library and its dependencies can be configured
 
 In the *environment* section, the platform, board, and framework are specified. PlatformIO will take care of downloading and installing all dependencies.
 
-In the following example, we use the XMC 2Go Evaluation Kit (only available for Arduino):
+In the following example, we use the XMC1100 Evaluation Kit (only available for Arduino):
 
 ```
 [env:xmc1100_xmc2go]
@@ -22,3 +22,4 @@ hall-switch
     
 # Using the repository URL
     https://github.com/Infineon/DC-Motor-Control-TLE94112EL.git#master
+```

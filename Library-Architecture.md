@@ -36,7 +36,7 @@ rotation calculation applications.
 These code sources can be found under *"src/corelib"*. 
 
 The core lib API provides access to all *Tle94112* functionalities given the 
-instances to the required PAL instances. Find more information in the [Tle94112 API](Hall-Switch-API) sections. 
+instances to the required PAL instances. Find more information in the [Tle94112 API](TLE94112-API) and [TLE94112Motor API](TLE94112Motor-API) sections. 
 
 ## Platform Abstraction Layer (PAL) Interface
 

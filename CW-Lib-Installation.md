@@ -13,13 +13,13 @@ The installation process described here applies for the **43xxx-Wi-Fi** platform
 
    The folder can be located in any other valid component folder. Nevertheless, the *43xxx-Wi-Fi/libraries/drivers/sensors* is logically the folder where hardware peripheral libraries should be placed. 
 
-2. Copy the *app* folder from *hall-switch/src/framework/wiced-43xxx* into the *apps/snip* path and change the name to *hall_switch*. 
+2. Copy the *app* folder from *TLE94112/src/framework/wiced-43xxx* into the *apps/snip* path (in the picture it is ifx/TLE94112 but that will also work). 
 
    <img src="img/source-tree-wiced-lib.png" width="230px">  <img src="img/source-tree-wiced-snip.png" width="230px">
    
    Alternatively, the *conf_lib.bat* (for Windows) or *conf_lib.sh* (in Linux) will create a symbolic link in the *apps/snips* folder automatically. :warning: But be aware that linked files will be change in both locations when modified!
 
-3. With this configuration the different make targets can be created with the WICED make target naming conventions. This is described throughly in section 3.4 of the User Guide, which can be found here: s*43xxx-Wi-Fi/doc/WICED-QST.pdf*.
+3. With this configuration the different make targets can be created with the WICED make target naming conventions. This is described thoroughly in section 3.4 of the User Guide, which can be found here: s*43xxx-Wi-Fi/doc/WICED-QST.pdf*.
 
 
 #### :warning: **Before Building** :warning:

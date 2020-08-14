@@ -30,8 +30,8 @@ peripheral. The *core library* remains C++ agnostic by interacting with the spec
 through a *Platform Abstraction Layer* interface. No other dependencies than standard C/C++ modules 
 and the PAL are found in these sources. 
 
-Additionally to the *Tle94112* class, a derived *Hall Speed* class extends its functionality for speed 
-rotation calculation applications. 
+Additionally to the *Tle94112* class, a *Tle94112Motor* class extends the functionality with easy to use
+functions allowing a to control a motor commands like start, top, coast, etc. . 
 
 These code sources can be found under *"src/corelib"*. 
 

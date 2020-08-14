@@ -20,20 +20,16 @@ To illustrate this approach, it is easier to evaluate a concrete implementation 
 
 1. Adapt the constructor arguments to those used for platform class creation (GPIO, Timer and SPI) in the new framework, using the native data types and structures. Hide what can be already defined for that platform and provide as much abstraction and simplicity as possible.
 
-    For example, the core library Hall API constructor (this is an example and similar for the TLE94112):
+    For example, the core library of the base constructor is defined like this:
 
     ```
-    HallSwitch(GPIO    * output,
-               CBack_t   cBack  = NULL,
-               GPIO    * power  = NULL);
+    Tle94112(void* bus, uint8_t csPin);
     ```
 
     is wrapped for Arduino like this:
 
     ```
-    HallSwitchIno(uint8_t             outputPin, 
-                  HallSwitch::CBack_t cBack      = NULL,
-                  uint8_t             powerPin   = UNUSED_PIN);
+    Tle94112Ino(SPIClass &bus, uint8_t csPin);
     ```
 
     While it does not seems to simplify much in number of arguments, an Arduino developer can simply pass the pin number as argument, and does not need to deal with the (probably unknown) GPIO classes, neither specify further GPIO configuration as the mode (input, output, pull-up..), positive/negative logic, etc. 
@@ -42,8 +38,12 @@ To illustrate this approach, it is easier to evaluate a concrete implementation 
      
     For each ecosystem and framework, any other criteria can be chosen, hopefully matching as well its code conventions, implantation principles and paradigms.  
 
+The following part does not apply to the *TLE9412* library as it is not used here but the framework concept allows
+such definitions. So this part is only here for completeness. Please refer to other Infineon framework libraries like the *Hall Switch*
+or the *High-Side Switch* which use this concept.
+
 2. Define structs with the hardware configuration parameters pre-configured for the ported stacked eval kit based hardware platforms. 
-For existing hardware peripheral break-out boards and shields hardware connections with the base MCU evaluation boards, the GPIO ports (and the timer instances) might be are already fixed (These examples refer to the Infineon Hall Switch and the TLE4964 sensors and are not needed for the *TLE94112*).
+For existing hardware peripheral break-out boards and shields hardware connections with the base MCU evaluation boards, the GPIO ports (and the timer instances) might be are already fixed.
 
     A constructor accepting as argument these predefined configuration can make life even easier to the library users.
 
@@ -63,6 +63,3 @@ For existing hardware peripheral break-out boards and shields hardware connectio
     extern PlatformIno_t TLE4922_2GoKit;                /**< TLE4922 Kit 2Go  */
     ```
     Its definition can be found in the corresponding .cpp file.
-
-
-

@@ -6,7 +6,7 @@ In the following sections, some additional explanations and hints are provided:
 
 Implement the abstract PAL interface for you framework. The **GPIO class**, **Timer class** and **SPIC class** are mandatory.
 
-The Doxygen comments on the *"src/pal/gpio.hpp"*, *"src/pal/timer-hpp"* and *"src/pal/spic-hpp"* describe the required behavior of each function of the [PAL Interface](PAL-Interface). 
+The Doxygen comments on the *"src/pal/gpio.hpp"*, *"src/pal/timer.hpp"* and *"src/pal/spic.hpp"* describe the required behavior of each function of the [PAL Interface](PAL-Interface). 
 
 Consider the existing framework implementations as reference examples for you design: *"/src/framework/sample_fmwk/pal"*. Some of the functions are optional depending on your framework and intended usage of the library. 
 

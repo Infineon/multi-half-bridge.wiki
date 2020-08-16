@@ -23,10 +23,10 @@ Micro-USB to USB A cable |
 
 ### Required Software
 
-* [Segger J-Link](https://www.segger.com/downloads/jlink)
-* [Arduino IDE](https://www.arduino.cc/en/main/software)
+* [Segger J-Link](https://www.segger.com/downloads/jlink) either for Windows or Linux
+* [Arduino IDE](https://www.arduino.cc/en/main/software) either for Windows or Linux
 * XMC-for-Arduino (Installed with Arduino IDE)
-* This library (Installed with Arduino IDE, v2.0.0 or higher)
+* this library (Installed with Arduino IDE, v2.0.0 or higher)
 
 ### Tutorial
 

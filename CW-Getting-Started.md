@@ -11,25 +11,29 @@ TLE94112 |<img src="https://github.com/Infineon/Assets/raw/master/Pictures/TLE94
 a DC Motor | <img src="img/lowres-INFIN_Icon_MotorDrivers_02.eps.png" width="100"> |
 a power source | between 4V and 40V, reasonable for your motor
 pin headers | solder them to the shield
-Micro-USB to USB A cable |
+Micro-USB to USB A cable | use the cable included into the CYW943907AEVAL1F Evaluation Kit
 
 ### Required Software
 
 * [WICED Studio](https://community.cypress.com/community/software-forums/wiced-wifi/wiced-wifi-documentation)
 * [TLE94112](https://github.com/Infineon/DC-Motor-Control-TLE94112EL) (v2.0.0 or higher)
-* [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) Serial Terminal 
-* This library (Installed with WICED SDK)
+* for Windows: [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) Serial Terminal 
+* for Linux: [miniCom](https://help.ubuntu.com/community/Minicom)
+* this library (Installed with WICED SDK)
 
 ### Tutorial
 
 #### Software Installation
 
-0. **Install WICED Studio**. Download the software and follow the instructions in the following [website](https://community.cypress.com/community/software-forums/wiced-wifi/wiced-wifi-documentation). Registration is required.
+0. **install WICED Studio**. Download the software and follow the instructions in the following [website](https://community.cypress.com/community/software-forums/wiced-wifi/wiced-wifi-documentation). Registration is required.
 
-1. **Install PuTTY**. Downloadable from the official [website](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or use an other
+1. **for Windows install PuTTY**. Downloadable from the official [website](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or use an other
 sufficient terminal under your system.
 
-2. **Install the TLE94112 library**. Follow the steps in the [WICED Lib Installation](CW-Lib-Installation) section. 
+2. **for Linux install miniCom**. Use your system installer (apt, apt-get, pkcon, zypper or similar). You can also use any other
+similar software.
+
+3. **install the TLE94112 library**. Follow the steps in the [WICED Lib Installation](CW-Lib-Installation) section. 
 
 
 #### Hardware Setup

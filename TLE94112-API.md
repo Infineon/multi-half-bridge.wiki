@@ -12,4 +12,4 @@ List of the basic TLE94112 public API functions:
 * getHBOpenLoad()
 * clearErrors()
 
-Find the complete documentation for each function and and rest of the library code structures in the [Tle94112 API](https://infineon.github.io/Tle94112/d8/dd9/group__hspapi.html) Doxygen docs section.
+Find the complete documentation for each function and and rest of the library code structures in the [Tle94112 API](https://infineon.github.io/DC-Motor-Control-TLE94112EL/d5/dd0/group__tle94112api.html) Doxygen docs section.

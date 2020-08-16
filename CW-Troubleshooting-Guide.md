@@ -76,7 +76,8 @@ Also ```NULL``` needs to be rewritten as ```(void *) 0```. Check the modificatio
 
 The default pin setting for the first SPI port is on the WICED Header J6 and not on the Arduino Header J12.
 This will not work with an Arduino compatible shield attached, so we have to change the pin layout for
-not only the chip select (SS) pin, but also for the miso (MISO), mosi (MOSI) and system clock pin (SCK)
+not only the chip select (SS) pin, but also for the miso (MISO), mosi (MOSI) and system clock pin (SCK).
+(see picture 1.a. the target SPI pin, 1.b. the default set SPI pins)
 
 Default setting for SPI port WICED_SPI_1. This does not work for Arduino shields!.
 ```
@@ -144,4 +145,5 @@ Files to be change:
 
 ### Powering the shield
 Last, but not least we need to power the *TLE94112* shield. Also this shield can run with either 3.3V or 5V, it needs it VDD power on the
-5V pin of the Arduino header, but this pin is not connected on the 43xxx board, so we have to set the 3.3V and the 5V pin short (see picture above).
+5V pin of the Arduino header, but this pin is not connected on the 43xxx board, so we have to set the 3.3V and the 5V pin short 
+(see picture above under 2.).

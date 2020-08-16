@@ -33,4 +33,4 @@ List of Arduino Hall public API functions:
 * getSpeed()
 * rampSpeed()
 
-Find the complete documentation for each of the Arduino functions and and rest of the library code structures in the [Arduino API](https://infineon.github.io/hall-switch/db/d65/group__hsino.html) Doxygen docs section.
+Find the complete documentation for each of the Arduino functions and and rest of the library code structures in the [Arduino API](https://infineon.github.io/DC-Motor-Control-TLE94112EL/d5/d74/group__tle94112ino.html) Doxygen docs section.

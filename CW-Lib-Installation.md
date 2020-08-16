@@ -2,24 +2,26 @@
 
 The installation process described here applies for the **43xxx-Wi-Fi** platform:
 
-1. Download the .zip or tar.gz file from [releases](https://github.com/Infineon/hall-switch/releases) and extract it in the following location:
+1. Download the .zip or tar.gz file from [releases](https://github.com/Infineon/DC-Motor-Control-TLE94112EL/releases) and extract it in the following location:
 
    ```
-   <path_to_WICED_workspace>/WICED-Studio-6.4/43xxx_Wi-Fi/libraries/drivers/sensors/
+   <!-- <path_to_WICED_workspace>/WICED-Studio-6.4/43xxx_Wi-Fi/libraries/drivers/motor-control/ -->
    ```
-   Set the library folder name to **hall-switch**.
+   Set the library folder name to **TLE94112**.
 
    This *path_to_WICED_workspace* is by default installed in *C:\\* for windows and in *home/* for Linux. 
 
-   The folder can be located in any other valid component folder. Nevertheless, the *43xxx-Wi-Fi/libraries/drivers/sensors* is logically the folder where hardware peripheral libraries should be placed. 
+   The folder can be located in any other valid component folder. Nevertheless, the *43xxx-Wi-Fi/libraries/drivers/motor-control* is logically the folder where hardware peripheral libraries for motor controlling should be placed. 
 
-2. Copy the *app* folder from *TLE94112/src/framework/wiced-43xxx* into the *apps/snip* path (in the picture it is ifx/TLE94112 but that will also work). 
+2. Copy the *app* folder from *TLE94112/src/framework/wiced-43xxx* into the *apps/ifx/TLE94112* path (you can also use the snip directory or any other directory in the app folder, it will also work). 
 
    <img src="img/source-tree-wiced-lib.png" width="230px">  <img src="img/source-tree-wiced-snip.png" width="230px">
-   
-   Alternatively, the *conf_lib.bat* (for Windows) or *conf_lib.sh* (in Linux) will create a symbolic link in the *apps/snips* folder automatically. :warning: But be aware that linked files will be change in both locations when modified!
 
-3. With this configuration the different make targets can be created with the WICED make target naming conventions. This is described thoroughly in section 3.4 of the User Guide, which can be found here: s*43xxx-Wi-Fi/doc/WICED-QST.pdf*.
+3. Alternatively use the *conf_lib.bat* (for Windows) or *conf_lib.sh* (in Linux) in the *.../motor-control/TLE94112/scr/framework/wiced-43xxx* folder.
+   They will create a symbolic link in the *apps/ifx* folder automatically.
+   :warning: But be aware that linked files will be change in both locations when modified!
+
+4. With this configuration the different make targets can be created with the WICED make target naming conventions. This is described thoroughly in section 3.4 of the User Guide, which can be found here: s*43xxx-Wi-Fi/doc/WICED-QST.pdf*.
 
 
 #### :warning: **Before Building** :warning:

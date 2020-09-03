@@ -95,18 +95,16 @@ Pin setting which works for Arduino shields.
     SS = WICED_GPIO_7
 ```
 
-Pin setting which works for the TLE94112 shield, as we need a continuous signal on chipselect (SS) during send and receive part.
-Therefore chipselect is left on the original pin setting WICED_GPIO_22 and the real chipselect on WICED_GPIO_7 is set in the 
-framework SPIC class.
+The *TLE94112* needs a continuous low signal on chipselect (SS) during send and receive part, which will not work with the 
+SPI driver default setting. Therefore we set the chipselect (SS) pin on WICED_GPIO_NONE and the real chipselect on WICED_GPIO_7
+in the framework SPIC class. Also the default GSIO SPI driver is not complete. We will exchange that with the bit banging driver too.
+So a pin setting which works for the TLE94112 shield looks like:
 ```
     MOSI = WICED_GPIO_6
     MISO = WICED_GPIO_8
     SCK = WICED_GPIO_5
-    SS = WICED_GPIO_22
+    SS = WICED_GPIO_NONE
 ```
-The *TLE94112* needs a continuous low signal on chipselect (SS) during send and receive part, which will not work with the 
-SPI driver. Therefore we leave the chipselect (SS) pin on WICED_GPIO_22 and set the real chipselect on WICED_GPIO_7 is set in the
-framework SPIC class. Also the default GSIO SPI driver is not complete. We will exchange that with the bit banging driver too.
 
 For these changes in the SPI we add an additional SPI port to the platform_spi_peripherals list as WICED_SPI_0 with the
 following setting in the *<WICED_SDK>/platforms/<platform_name>/platform.c file. This additional setting will not disturb
@@ -120,7 +118,7 @@ const platform_spi_t platform_spi_peripherals[] =
        .pin_mosi                = &platform_gpio_pins[WICED_GPIO_6],
        .pin_miso                = &platform_gpio_pins[WICED_GPIO_8],
        .pin_clock               = &platform_gpio_pins[WICED_GPIO_5],
-       .pin_cs                  = &platform_gpio_pins[WICED_GPIO_22],
+       .pin_cs                  = &platform_gpio_pins[WICED_GPIO_NONE],
        .driver                  = &spi_bb_driver,
     },
 ```

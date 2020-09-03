@@ -7,13 +7,13 @@ The following hardware platforms are compatible and tested:
 | Hardware platform | Type                | SDK                         | file marker | checked |
 |:------------------|:--------------------|:----------------------------|:------------|---------|
 | Arduino/Genuino   | Uno                 | Arduino IDE or PlatformIO   | -ino        | yes     |
-|                   | Uno clone           | Arduino IDE                 | -ino        |         |
+|                   | Uno clone           | Arduino IDE                 | -ino        | yes     |
 |                   | Leonardo            | Arduino IDE or PlatformIO   | -ino        |         |
 | Infineon XMC      | XMC1100 Boot Kit    | Arduino IDE or PlatformIO   | -ino        | yes     |
 |                   | XMC4700 Relax Kit   | Arduino IDE or PlatformIO   | -ino        | yes     |
 |                   | XMC4800 Relax Kit   | Arduino IDE or PlatformIO   | -ino        |         |
 | Cypress 43xxx     | CYW43907AEVAL1F     | WICED SDK                   | -wiced      | yes     |
-|                   |                     |                             |             |         |
+| Cypress PSoC 6    | CY8CPROTO-062-4343W | Modus Toolbox               | -mtb        |         |
 
 Any MCU platform which has an Arduino/Genuino port like the [XMC-for-Arduino](https://github.com/Infineon/XMC-for-Arduino) should
 work (this is not tested) with this shield by using the default Arduino platform.

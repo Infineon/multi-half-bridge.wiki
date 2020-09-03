@@ -18,7 +18,7 @@ The support for the multiple hardware platforms is then provided by each develop
 
 The specific *Tle94112* library modules are depicted more specifically below:
 
-<img src="img/halls-arch.png" width=370>
+<img src="img/tle94112-arch.png" width=370>
 
 In the next sections, the information of the main architecture modules for the *Tle94112* 
 library is extended.

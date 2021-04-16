@@ -30,8 +30,8 @@
     - <a href="RPi-Examples">Examples</a><br>
  > **Raspberry Pi (Python)**<br>
     - <a href="Py-Getting-Started">Getting Started</a><br>
-    - <a href="Py-Library-Installation">Lib Installation</a><br>    
-    - <a href="RPi-API">RPi Python API</a><br>
+    - <a href="Py-Library-Installation">Lib Installation</a><br>
+    - <a href="Py-API">RPi Python API</a><br>
     - <a href="Py-Examples">Examples</a><br>
 
 <a href="Examples"><b>5. Examples</b></a><br>

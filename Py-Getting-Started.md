@@ -62,7 +62,7 @@ sudo apt-get install python3-pip
 ```
 into the command line of your Raspberry Pi. Afterwards you can install the Infineon multi half bridge library by typing
 ```
-sudo pip3 install infineon-mhb
+sudo pip3 install multi-half-bridge
 ```
 
 ### Clone the repository 

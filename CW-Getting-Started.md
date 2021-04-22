@@ -7,7 +7,7 @@ In this quick tutorial we will explain how to use the TLE94112 shield together w
 Name         | Picture |
 ---          |---      |
 [CYW943907AEVAL1F Evaluation Kit](https://www.cypress.com/documentation/development-kitsboards/cyw943907aeval1f-evaluation-kit) |<img src="img/CYW943907AEVAL1F-eval-kit.jpg" height="80px"> |
-TLE94112 |<img src="https://github.com/Infineon/Assets/raw/master/Pictures/TLE94112EL_Shield.png" style="max-width:100%;" width="100"> |
+[multi-half-bridge shield](https://github.com/Infineon/multi-half-bridge) (v3.0.0 or higher) |<img src="https://github.com/Infineon/Assets/raw/master/Pictures/TLE94112EL_Shield.png" style="max-width:100%;" width="100"> |
 a DC Motor | <img src="img/lowres-INFIN_Icon_MotorDrivers_02.eps.png" width="100"> |
 a power source | between 4V and 40V, reasonable for your motor
 pin headers | solder them to the shield
@@ -16,7 +16,7 @@ Micro-USB to USB A cable | use the cable included into the CYW943907AEVAL1F Eval
 ### Required Software
 
 * [WICED Studio](https://community.cypress.com/community/software-forums/wiced-wifi/wiced-wifi-documentation)
-* [TLE94112](https://github.com/Infineon/multi-half-bridge) (v2.0.0 or higher)
+* [multi-half-bridge shield](https://github.com/Infineon/multi-half-bridge) (v2.0.0 or higher)
 * for Windows: [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) Serial Terminal 
 * for Linux: [miniCom](https://help.ubuntu.com/community/Minicom)
 * this library (Installed with WICED SDK)
@@ -33,7 +33,7 @@ sufficient terminal under your system.
 2. **for Linux install miniCom**. Use your system installer (apt, apt-get, pkcon, zypper or similar). You can also use any other
 similar software.
 
-3. **install the TLE94112 library**. Follow the steps in the [WICED Lib Installation](CW-Lib-Installation) section. 
+3. **install the multi-half-bridge library**. Follow the steps in the [WICED Lib Installation](CW-Lib-Installation) section. 
 
 
 #### Hardware Setup

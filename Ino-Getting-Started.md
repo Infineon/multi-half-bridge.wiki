@@ -15,7 +15,7 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
 Name         | Picture |
 ---          |---      |
 MCU | <img src="img/XMC4700_Relax_Kit.jpg" width="100"> or compatible|
-TLE94112 |<img src="https://github.com/Infineon/Assets/raw/master/Pictures/TLE94112EL_Shield.png" style="max-width:100%;" width="100"> |
+[multi-half-bridge shield](https://github.com/Infineon/multi-half-bridge) (v3.0.0 or higher) |<img src="https://github.com/Infineon/Assets/raw/master/Pictures/TLE94112EL_Shield.png" style="max-width:100%;" width="100"> |
 a DC Motor | <img src="img/lowres-INFIN_Icon_MotorDrivers_02.eps.png" width="100"> |
 a power source | between 4V and 40V, reasonable for your motor
 pin headers | solder them to the shield

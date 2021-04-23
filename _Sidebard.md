@@ -18,10 +18,10 @@
     - <a href="Ino-Library-Installation">Lib Installation</a><br>
     - <a href="Arduino-API">Arduino API</a><br>
     - <a href="PlatformIO">PlatformIO</a><br>
- > **Cypress PSoc6**<br>
+ > **Cypress PSoC 6**<br>
     - <a href="PSOc-Getting-Started">Getting Started</a><br>
     - <a href="PSoc-Library-Installation">Lib Installation</a><br>
-    - <a href="PSoc-API">WICED API</a><br>
+    - <a href="PSoc-API">PSoC API</a><br>
     - <a href="PSoc-Examples">Examples</a><br>
  > **Cypress WICED**<br>
     - <a href="CW-Getting-Started">Getting Started</a><br>

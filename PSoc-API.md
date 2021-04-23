@@ -4,16 +4,16 @@ Full documentation [here](https://infineon.github.io/multi-half-bridge/).
 
 #### Include the multi half bridge library
 ```
-#include "tle94112-rpi.hpp"
-#include "tle94112-motor.hpp"
+#include <tle94112-psoc6hal.hpp>
+#include <tle94112-motor.hpp>
 ```
 
-#### Create an object from the `Tle94112Rpi` class
+#### Create an object from the `Tle94112Psoc6hal` class
 ```
-Tle94112Rpi controller;
+Tle94112Psoc6hal controller;
 ```
 
-The `Tle94112Rpi` class is used for low level communication with the motor controller. One instance per controller is needed.
+The `Tle94112Psoc6hal` class is used for low level communication with the motor controller. One instance per controller is needed.
 
 #### Create an object from the `Tle94112Motor` class
 ```

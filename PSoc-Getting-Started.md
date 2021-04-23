@@ -1,24 +1,23 @@
-# Getting Started with Python framework on Raspberry Pi
+# Getting Started with TLE94112EL Arduino Shield & PSoC 6
 
-This page explains how to install and use the Python wrapper for the multi half bridge library with the TLE94112ES HAT for Raspberry Pi.
+This page explains how to set up everything to work with the Modus Toolbox, PSoC 6 and the TLE94112EL Arduino Shield.
 
 ## Overview
 
 ### Required experience
 * Experience level: Moderate
-* Basic linux user level
-* Basic programming skills: Python
+* Basic programming skills: C / C++
 
 ### Required Hardware
 
 Name         | Picture |
 ---          |---      |
-[multi-half-bridge shield](https://github.com/Infineon/multi-half-bridge) (v3.0.0 or higher) | <img src="https://github.com/Infineon/Assets/raw/master/Pictures/TLE94112EL_Shield.png" style="max-width:100%;" width="100">
-PSoc6 board like this |<img src="img/CY8CPROTO_062_4343W_KitImage.png" height="80px">
+[TLE94112EL Arduino Shield](https://www.infineon.com/cms/de/product/evaluation-boards/tle94112el_shield/) | <img src="https://github.com/Infineon/Assets/raw/master/Pictures/TLE94112EL_Shield.png" style="max-width:100%;" width="100">
+PSoC 6 kit like [this](https://www.cypress.com/documentation/development-kitsboards/psoc-6-wi-fi-bt-prototyping-kit-cy8cproto-062-4343w) |<img src="img/CY8CPROTO_062_4343W_KitImage.png" height="80px">
 Compatible DC motor | <img src="img/lowres-INFIN_Icon_MotorDrivers_02.eps.png" width="80">
 a power source | between 4V and 40V, reasonable for your motor
-Micro-USB to USB A cable | use the cable included into the CYW943907AEVAL1F Evaluation Kit
-pin headers and cables | solder or them to the shield and connect the MCU
+Micro-USB to USB A cable | use the cable included into the [CY8CPROTO-062-4343W Prototyping Kit](https://www.cypress.com/documentation/development-kitsboards/psoc-6-wi-fi-bt-prototyping-kit-cy8cproto-062-4343w)
+pin headers and cables | solder or plug them into the shield and prototyping kit
 
 ### Required Software
 
@@ -32,7 +31,7 @@ pin headers and cables | solder or them to the shield and connect the MCU
 
 #### Software Installation
 
-0. **install Modus Toolbx**. Download the software and follow the instructions in the following [website](https://www.cypress.com/products/modustoolbox)
+0. **install Modus Toolbox**. Download the software and follow the instructions in the following [website](https://www.cypress.com/products/modustoolbox)
 
 1. **for Windows install PuTTY**. Downloadable from the official [website](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or use an other
 sufficient terminal under your system.
@@ -40,14 +39,14 @@ sufficient terminal under your system.
 2. **for Linux install miniCom**. Use your system installer (apt, apt-get, pkcon, zypper or similar). You can also use any other
 similar software.
 
-3. **install the multi-half-bridge library**. Follow the steps in the [PSoc Library Installation](PSoc-Library-Installation) section. 
+3. **install the multi-half-bridge library**. Follow the steps in the [PSoC Library Installation](PSoc-Library-Installation) section. 
 
 ## Tutorial
 
 ### Hardware Setup
 
-If you have a  PSoc6 board with an Arduino compatible header, than simply place the multi-half-bridge shield on top of this board, 
-for all other PSoc6 boards you must wire the right SPI pins from the board to the shield, including th EN (enable board) Pin, VDD and GND.
+If you have a  PSoC 6 board with an Arduino compatible header, than simply place the multi-half-bridge shield on top of this board, 
+for all other PSoC 6 boards you must wire the right SPI pins from the board to the shield, including th EN (enable board) Pin, VDD and GND.
 The following picture is an example for the [PSoC 6 Wi-Fi BT Prototyping Kit (CY8CPROTO-062-4343W)](https://www.cypress.com/documentation/development-kitsboards/psoc-6-wi-fi-bt-prototyping-kit-cy8cproto-062-4343w):
 
 <img src="img/psoc-proto-connect.png">

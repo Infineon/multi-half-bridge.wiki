@@ -25,7 +25,7 @@ You can find all the related information in this wiki.
         <td>List of supported embedded software frameworks and specific APIs</td>
     </tr>
     <tr>
-        <td><a href="Related-Links"><b>5. Examples</b></a></td>
+        <td><a href="Examples"><b>5. Examples</b></a></td>
         <td>Description of the library examples</td>
     </tr>
     <tr>

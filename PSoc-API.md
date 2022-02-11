@@ -1,6 +1,6 @@
 ### Basic API usage:
 
-Full documentation [here](https://infineon.github.io/multi-half-bridge/).
+Full documentation [here](https://infineon.github.io/multi-half-bridge/dd/dda/group__psoc6Api.html).
 
 #### Include the multi half bridge library
 ```

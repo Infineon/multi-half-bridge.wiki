@@ -1,8 +1,8 @@
 ## Introduction
 
-If you are new to PlatformIO, download and install first Visual Studio Code and the PlatformIO plugin. Please follow the instructions on the [official website](https://docs.platformio.org/en/latest/ide/pioide.html). Then go through [this tutorial](https://diyprojects.io/install-ide-platformio-extension-visual-studio-code-vscode-windows-32-bit-linux/#.XOVQP44zYnI) to get started with PlatformIO in VSCode and create a new project. 
+If you are new to PlatformIO, download and install first Visual Studio Code and the PlatformIO plugin. Please follow the instructions on the [official website](https://docs.platformio.org/en/latest/ide/pioide.html). Then go through [this tutorial](https://diyprojects.io/install-ide-platformio-extension-visual-studio-code-vscode-windows-32-bit-linux/#.XOVQP44zYnI) to get started with PlatformIO in VSCode and create a new project.
 
-## Library Installation 
+## Library Installation
 
 With the project created, now the library and its dependencies can be configured in the ***Platform.ini* Project File**. This file, located in the project root folder, includes one (or several) building environments `[env:__]`.
 
@@ -23,4 +23,4 @@ multi-half-bridge
 # Using the repository URL
 https://github.com/Infineon/multi-half-bridge.git#master
 ```
-You can also simply take the [platformio.ini](https://github.com/Infineon/multi-half-bridge/blob/master/platformio.ini) file from the [multi-half-bridge](https://github.com/Infineon/multi-half-bridge) repository.
+You can also simply take the [platformio.ini](https://github.com/Infineon/multi-half-bridge/blob/master/src/framework/arduino/platformio.ini) file from the [multi-half-bridge](https://github.com/Infineon/multi-half-bridge) repository.

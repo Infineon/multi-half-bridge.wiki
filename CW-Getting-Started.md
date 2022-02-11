@@ -15,9 +15,9 @@ Micro-USB to USB A cable | use the cable included into the CYW943907AEVAL1F Eval
 
 ### Required Software
 
-* [WICED Studio](https://community.cypress.com/community/software-forums/wiced-wifi/wiced-wifi-documentation)
+* [WICED Studio](https://www.infineon.com/cms/en/design-support/tools/sdk/wireless-connectivity-wiced-software-sdk/)
 * [multi-half-bridge shield](https://github.com/Infineon/multi-half-bridge) (v2.0.0 or higher)
-* for Windows: [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) Serial Terminal 
+* for Windows: [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) Serial Terminal
 * for Linux: [miniCom](https://help.ubuntu.com/community/Minicom)
 * this library (Installed with WICED SDK)
 
@@ -25,7 +25,7 @@ Micro-USB to USB A cable | use the cable included into the CYW943907AEVAL1F Eval
 
 #### Software Installation
 
-0. **install WICED Studio**. Download the software and follow the instructions in the following [website](https://community.cypress.com/community/software-forums/wiced-wifi/wiced-wifi-documentation). Registration is required.
+0. **install WICED Studio**. Download the software and follow the instructions in the following [website](https://www.infineon.com/cms/en/design-support/tools/sdk/wireless-connectivity-wiced-software-sdk/). Registration is required.
 
 1. **for Windows install PuTTY**. Downloadable from the official [website](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or use an other
 sufficient terminal under your system.
@@ -33,14 +33,14 @@ sufficient terminal under your system.
 2. **for Linux install miniCom**. Use your system installer (apt, apt-get, pkcon, zypper or similar). You can also use any other
 similar software.
 
-3. **install the multi-half-bridge library**. Follow the steps in the [WICED Lib Installation](CW-Lib-Installation) section. 
+3. **install the multi-half-bridge library**. Follow the steps in the [WICED Lib Installation](CW-Lib-Installation) section.
 
 
 #### Hardware Setup
 
 The TLE94112 needs to be stacked on the mcu and due to the pin layout of the headers, this is fail save.
 Then, simply connect it to the computer with the USB cable. If you are using the Cypress 43xxx boards, than refer
-to the board documentation or schematics to check wether the 5V VDD pin is connected or not. If not than 
+to the board documentation or schematics to check wether the 5V VDD pin is connected or not. If not than
 you must bridge the 3.3V VDD pin and 5V VDD pin on the arduino header to power up the shield.
 See also the [trouble shooting guide](CW-Troubleshooting-Guide).
 
@@ -61,7 +61,7 @@ With the hardware connected, the software installed, and the several [bugs fixin
 
 3. **WICED make target**
 
-   Create target *"snip.TLE94112/basicTest-CYW943907AEVAL1F download run"* and click on it. 
+   Create target *"snip.TLE94112/basicTest-CYW943907AEVAL1F download run"* and click on it.
 
    <img src="img/make-target.png" height="300px">
 

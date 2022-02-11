@@ -8,12 +8,6 @@ To run this examples use either the Arduino IDE or something similar like the [P
 * examples/speedControl/speedControl.ino - Show how to control a motor only with the basic library.
 * all Arduino sketches are also available for the other included platforms. See below the src/framework/PLATFORM directory.
 
-## DIY-projects
-* there are two Lego robots using the TLE94112 shields for controlling motors.
- * a [Lego omiwheel driving robot](https://www.infineon.com/cms/en/tools/landing/infineon-for-makers/diy-projects/) 
- * a [Lego six axes robot](https://www.infineon.com/cms/en/tools/landing/infineon-for-makers/diy-projects/)
-
-
 ## examples
 
 ### basicTest

@@ -1,6 +1,6 @@
 ### Basic API usage:
 
-Full documentation [here](https://infineon.github.io/multi-half-bridge/).
+Full documentation [here](https://infineon.github.io/multi-half-bridge/d2/d1d/group__rpiApi.html).
 
 #### Include the multi half bridge library
 ```
@@ -94,4 +94,4 @@ controller.clearErrors();
 
 This method clears all error flags which are not persisting. Required to re-enable the outputs after a latching error like over-current or over-voltage shut them down. More information can be found in [this example](RPi-Examples###errorDiagnosis).
 
-Find the complete documentation in the [Raspberry Pi](https://infineon.github.io/multi-half-bridge/) Doxygen docs section.
+Find the complete documentation in the [Raspberry Pi](https://infineon.github.io/multi-half-bridge/df/d64/group__tle94112rpi.html) Doxygen docs section.

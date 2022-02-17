@@ -18,11 +18,11 @@
     - <a href="Ino-Library-Installation">Lib Installation</a><br>
     - <a href="Arduino-API">Arduino API</a><br>
     - <a href="PlatformIO">PlatformIO</a><br>
- > **Cypress PSoC 6**<br>
-    - <a href="PSOc-Getting-Started">Getting Started</a><br>
-    - <a href="PSoc-Library-Installation">Lib Installation</a><br>
-    - <a href="PSoc-API">PSoC API</a><br>
-    - <a href="PSoc-Examples">Examples</a><br>
+ > **Cypress ModusToolbox**<br>
+    - <a href="ModusToolbox-Getting-Started">Getting Started</a><br>
+    - <a href="ModusToolbox-Library-Installation">Lib Installation</a><br>
+    - <a href="ModusToolbox-API">ModusToolbox API</a><br>
+    - <a href="ModusToolbox-Examples">Examples</a><br>
  > **Cypress WICED**<br>
     - <a href="CW-Getting-Started">Getting Started</a><br>
     - <a href="CW-Lib-Installation">Lib Installation</a><br>

@@ -1,6 +1,6 @@
-# Getting Started with TLE94112EL Arduino Shield & PSoC 6
+# Getting Started with TLE94112EL Arduino Shield & ModusToolbox
 
-This page explains how to set up everything to work with the Modus Toolbox, PSoC 6 and the TLE94112EL Arduino Shield.
+This page explains how to set up everything to work with the ModusToolbox and the TLE94112EL Arduino Shield.
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page explains how to set up everything to work with the Modus Toolbox, PSoC
 Name         | Picture |
 ---          |---      |
 [TLE94112EL Arduino Shield](https://www.infineon.com/cms/de/product/evaluation-boards/tle94112el_shield/) | <img src="https://github.com/Infineon/Assets/raw/master/Pictures/TLE94112EL_Shield.png" style="max-width:100%;" width="100">
-PSoC 6 kit like [this](https://www.cypress.com/documentation/development-kitsboards/psoc-6-wi-fi-bt-prototyping-kit-cy8cproto-062-4343w) |<img src="img/CY8CPROTO_062_4343W_KitImage.png" height="80px">
+ModusToolbox HAL compatible kit like [this](https://www.cypress.com/documentation/development-kitsboards/psoc-6-wi-fi-bt-prototyping-kit-cy8cproto-062-4343w) |<img src="img/CY8CPROTO_062_4343W_KitImage.png" height="80px">
 Compatible DC motor | <img src="img/lowres-INFIN_Icon_MotorDrivers_02.eps.png" width="80">
 a power source | between 4V and 40V, reasonable for your motor
 Micro-USB to USB A cable | use the cable included into the [CY8CPROTO-062-4343W Prototyping Kit](https://www.cypress.com/documentation/development-kitsboards/psoc-6-wi-fi-bt-prototyping-kit-cy8cproto-062-4343w)
@@ -23,8 +23,8 @@ pin headers and cables | solder or plug them into the shield and prototyping kit
 
 * [Modus Toolbox](https://www.cypress.com/products/modustoolbox)
 * Infineon multi-half-bridge library (this library)
-* see library <a href="PSoc-Library-Installation">Lib Installation</a><br>
-* for Windows: [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) Serial Terminal 
+* see library <a href="ModusToolbox-Library-Installation">Lib Installation</a><br>
+* for Windows: [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) Serial Terminal
 * for Linux: [miniCom](https://help.ubuntu.com/community/Minicom)
 
 ### Tutorial
@@ -39,14 +39,14 @@ sufficient terminal under your system.
 2. **for Linux install miniCom**. Use your system installer (apt, apt-get, pkcon, zypper or similar). You can also use any other
 similar software.
 
-3. **install the multi-half-bridge library**. Follow the steps in the [PSoC Library Installation](PSoc-Library-Installation) section. 
+3. **install the multi-half-bridge library**. Follow the steps in the [ModusToolbox Library Installation](ModusToolbox-Library-Installation) section.
 
 ## Tutorial
 
 ### Hardware Setup
 
-If you have a  PSoC 6 board with an Arduino compatible header, than simply place the multi-half-bridge shield on top of this board, 
-for all other PSoC 6 boards you must wire the right SPI pins from the board to the shield, including th EN (enable board) Pin, VDD and GND.
+If you have a ModusToolbox HAL compatible board with an Arduino compatible header, than simply place the multi-half-bridge shield on top of this board,
+for all other ModusToolbox HAL compatible boards you must wire the right SPI pins from the board to the shield, including th EN (enable board) Pin, VDD and GND.
 The following picture is an example for the [PSoC 6 Wi-Fi BT Prototyping Kit (CY8CPROTO-062-4343W)](https://www.cypress.com/documentation/development-kitsboards/psoc-6-wi-fi-bt-prototyping-kit-cy8cproto-062-4343w):
 
 <img src="img/psoc-proto-connect.png">
@@ -56,7 +56,7 @@ The following picture is an example for the [PSoC 6 Wi-Fi BT Prototyping Kit (CY
 
 1. **Example basicTest**
 
-   If you have installed the *mtb-example-psoc6-multi-half-bridge*, than simply compile and run it. It will automatically start the *basicTest*.
+   If you have installed the *mtb-example-multi-half-bridge*, than simply compile and run it. It will automatically start the *basicTest*.
 
 2. **Terminal output**
 
@@ -65,7 +65,6 @@ The following picture is an example for the [PSoC 6 Wi-Fi BT Prototyping Kit (CY
 
 3. **More examples**
 
-   All available examples are included in the *mtb-example-psoc6-multi-half-bridge*, so to change to other ones,
+   All available examples are included in the *mtb-example-multi-half-bridge*, so to change to other ones,
    open the main.cpp file into the modus toolbox editor and
    change the *EXAMPLE* definition to one of the available options.
- 

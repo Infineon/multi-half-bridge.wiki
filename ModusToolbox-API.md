@@ -1,19 +1,19 @@
 ### Basic API usage:
 
-Full documentation [here](https://infineon.github.io/multi-half-bridge/dd/dda/group__psoc6Api.html).
+Full documentation [here](https://infineon.github.io/multi-half-bridge/de/d6a/group__tle94112mtb.html).
 
 #### Include the multi half bridge library
 ```
-#include <tle94112-psoc6hal.hpp>
+#include <tle94112-mtb.hpp>
 #include <tle94112-motor.hpp>
 ```
 
-#### Create an object from the `Tle94112Psoc6hal` class
+#### Create an object from the `Tle94112Mtb` class
 ```
-Tle94112Psoc6hal controller;
+Tle94112Mtb controller;
 ```
 
-The `Tle94112Psoc6hal` class is used for low level communication with the motor controller. One instance per controller is needed.
+The `Tle94112Mtb` class is used for low level communication with the motor controller. One instance per controller is needed.
 
 #### Create an object from the `Tle94112Motor` class
 ```
@@ -85,13 +85,13 @@ Set the speed of the motor to any integer value between -255 and 255. Negative v
 controller.getSysDiagnosis();
 ```
 
-This command reads out the error register of the multi half bridge. Please refer to example [errorDiagnosis](PSoc-Examples###errorDiagnosis) to understand the meaning of the different error flags.
+This command reads out the error register of the multi half bridge. Please refer to example [errorDiagnosis](ModusToolbox-Examples###errorDiagnosis) to understand the meaning of the different error flags.
 
 #### Clear error register
 ```
 controller.clearErrors();
 ```
 
-This method clears all error flags which are not persisting. Required to re-enable the outputs after a latching error like over-current or over-voltage shut them down. More information can be found in [this example](PSoc-Examples###errorDiagnosis).
+This method clears all error flags which are not persisting. Required to re-enable the outputs after a latching error like over-current or over-voltage shut them down. More information can be found in [this example](ModusToolbox-Examples###errorDiagnosis).
 
 Find the complete documentation in the [ModusToolbox](https://infineon.github.io/multi-half-bridge/) Doxygen docs section.
